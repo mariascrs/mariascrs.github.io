@@ -8,7 +8,6 @@
   - name: ePrint
     url: "https://eprint.iacr.org/2026/2808"
 
-
 - title: Rapid mixing in superspecial isogeny graphs
   authors: [Harun Kır, Olivier Taïbi, Benjamin Wesolowski]
   venue: In submission
@@ -25,10 +24,3 @@
   - name: ePrint
     url: "https://eprint.iacr.org/2026/2259"
 
-- title: Isogeny-based Signatures with Randomizable Keys
-  authors: [Andrea Basso, Giacomo Borin, Pierrick Dartois, Riccardo Invernizzi, Luciano Maino, Robi Pedersen, Michel Seck]
-  venue: In submission
-  year: 2026
-  links:
-  - name: ePrint
-    url: "https://eprint.iacr.org/2026/1169"

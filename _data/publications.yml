@@ -6,6 +6,15 @@
 #   award:    optional, e.g. "Best Paper Award"
 #   links:    buttons shown under the paper (ePrint, DOI, Slides, ...)
 
+- title: Isogeny-based Signatures with Randomizable Keys
+  authors: [Andrea Basso, Giacomo Borin, Pierrick Dartois, Riccardo Invernizzi, Luciano Maino, Robi Pedersen, Michel Seck]
+  venue: To appear at PKC 2027
+  year: 2027
+  links:
+  - name: ePrint
+    url: "https://eprint.iacr.org/2026/1169"
+
+
 - title: A computational framework for principally polarized abelian varieties and applications
   authors: [Etienne Piasecki, Benjamin Wesolowski]
   venue: To appear at Asiacrypt 2026
