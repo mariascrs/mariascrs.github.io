@@ -4,6 +4,21 @@
 #   event: short description, Markdown allowed
 #   links: optional (Slides, Recording, ...)
 
+- date: November 2026
+  title: Algorithms for solving the isogeny problem in dimension 2
+  event: "Invited speaker at the workshop on [Isogenies of Abelian Varieties: Applications to Post-Quantum Cryptography](https://bernoulli-isogeny.github.io/index.html)."
+  place: EPFL, Lausanne, Switzerland
+  links:
+  - name: Slides
+    url: "https://bernoulli-isogeny.github.io/Presentations/Corte_slides.pdf"
+  category: academic
+
+- date: October 2026
+  title: Rapid mixing in superspecial isogeny graphs
+  event: "Invited speaker at the [KULB seminar](https://www.esat.kuleuven.be/cosic/projects/isocrypt/seminars/)."
+  place: ULB, Brussels, Belgium
+  category: academic
+
 - date: July 2026
   title: Computing isogenies of odd degree in any dimension
   event: "Invited speaker at Computational Number Theory workshop at [FoCM](https://focm2026.univie.ac.at/)."
