@@ -17,9 +17,11 @@
 
 - title: A computational framework for principally polarized abelian varieties and applications
   authors: [Etienne Piasecki, Benjamin Wesolowski]
-  venue: To appear at Asiacrypt 2026
+  venue: Asiacrypt 2026
   year: 2026
   links:
+  - name: DOI
+    url: "https://doi.org/10.1007/978-3-032-45176-7_15"
   - name: ePrint
     url: "https://eprint.iacr.org/2026/1142"
 
